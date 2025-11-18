@@ -1,0 +1,4 @@
+[rules]
+Images = ["png", "jpg", "gif"]
+PDFs = ["pdf"]
+Text = ["txt", "doc", "docx"]
